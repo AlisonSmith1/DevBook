@@ -20,15 +20,15 @@ export function AuthLayout({ children }: AuthLayoutProps) {
     backgroundImageByPath[pathname] ?? backgroundImageByPath["/login"];
 
   return (
-    <main className="grid min-h-svh w-full grid-cols-[minmax(0,1fr)_48%] bg-auth-paper text-auth-ink max-[760px]:h-svh max-[760px]:grid-cols-1 max-[760px]:grid-rows-[minmax(12rem,32svh)_1fr] max-[760px]:overflow-auto">
+    <main className="grid min-h-svh w-full grid-cols-[minmax(0,1fr)_48%] bg-brand-paper text-brand-ink max-tablet:h-svh max-tablet:grid-cols-1 max-tablet:grid-rows-[minmax(12rem,32svh)_1fr] max-tablet:overflow-auto">
       <div
-        className="min-h-full bg-[#6b5038] bg-cover bg-left bg-no-repeat max-[760px]:min-h-48"
+        className="min-h-full bg-brand-wood bg-cover bg-left bg-no-repeat max-tablet:min-h-48"
         style={{ backgroundImage: `url("${backgroundImage}")` }}
         aria-hidden="true"
       />
       {/* 讓整組內容在表單區置中，欄位增加或出現錯誤訊息時也會自動調整。 */}
       <section
-        className="flex items-center justify-center bg-auth-paper px-[clamp(1.5rem,7vw,7rem)] py-6 max-[760px]:px-6"
+        className="flex items-center justify-center bg-brand-paper px-[clamp(1.5rem,7vw,7rem)] py-6 max-tablet:px-6"
         aria-label="Authentication"
       >
         {children}

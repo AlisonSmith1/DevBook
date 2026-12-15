@@ -5,49 +5,49 @@
   }
 
   .auth-field__label {
-    @apply text-[0.82rem] leading-[1.4] text-auth-label;
+    @apply text-[0.82rem] leading-[1.4] text-brand-label;
   }
 
   .auth-field__required {
-    @apply text-auth-error;
+    @apply text-brand-error;
   }
 
   .auth-field__input {
     font: inherit;
-    @apply box-border min-h-11 w-full rounded-none border border-auth-border bg-auth-input px-3 py-[0.65rem] text-auth-ink outline-none transition-[border-color,box-shadow] duration-[140ms] placeholder:text-auth-placeholder focus:border-auth-green focus:shadow-[0_0_0_2px_rgb(49_92_80_/_16%)] disabled:cursor-not-allowed disabled:bg-auth-disabled-bg disabled:text-auth-muted;
+    @apply box-border min-h-11 w-full rounded-none border border-brand-border bg-brand-input px-3 py-[0.65rem] text-brand-ink outline-none transition-[border-color,box-shadow] duration-control placeholder:text-brand-placeholder focus:border-brand-green focus:shadow-field-focus disabled:cursor-not-allowed disabled:bg-brand-disabled-bg disabled:text-brand-muted;
   }
 
   .auth-field--invalid .auth-field__input {
-    @apply border-auth-error;
+    @apply border-brand-error;
   }
 
   .auth-field__message {
-    @apply m-0 text-[0.75rem] leading-[1.45] text-auth-muted;
+    @apply m-0 text-[0.75rem] leading-[1.45] text-brand-muted;
   }
 
   .auth-field--invalid .auth-field__message {
-    @apply text-auth-error;
+    @apply text-brand-error;
   }
 
   .auth-button {
     font: inherit;
-    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-none border border-transparent px-4 py-[0.7rem] text-center text-[0.85rem] leading-[1.25] transition-[background-color,border-color,color] duration-[140ms] focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-auth-muted disabled:cursor-not-allowed disabled:opacity-[0.65];
+    @apply inline-flex min-h-11 cursor-pointer items-center justify-center gap-2 rounded-none border border-transparent px-4 py-[0.7rem] text-center text-[0.85rem] leading-[1.25] transition-[background-color,border-color,color] duration-control focus-visible:outline-2 focus-visible:outline-offset-[3px] focus-visible:outline-brand-muted disabled:cursor-not-allowed disabled:opacity-[0.65];
   }
 
   .auth-button--primary {
-    @apply w-full bg-auth-ink text-auth-paper;
+    @apply w-full bg-brand-ink text-brand-paper;
   }
 
   .auth-button--primary:hover:not(:disabled) {
-    @apply bg-auth-green-hover;
+    @apply bg-brand-green-hover;
   }
 
   .auth-button--secondary {
-    @apply border-auth-ink bg-transparent text-auth-ink;
+    @apply border-brand-ink bg-transparent text-brand-ink;
   }
 
   .auth-button--secondary:hover:not(:disabled) {
-    @apply bg-auth-ink/10;
+    @apply bg-brand-ink/10;
   }
 
   .auth-button__spinner {
