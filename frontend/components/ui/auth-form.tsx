@@ -23,13 +23,19 @@ export default function AuthForm({
 }: AuthFormProps) {
   return (
     <div className="w-full max-w-md">
-      <p className="mb-3 text-center text-[0.68rem] tracking-[0.18em] text-auth-muted uppercase">
+      <p
+        lang="en"
+        className="mb-3 text-center font-series text-[0.68rem] tracking-[0.18em] text-brand-muted uppercase"
+      >
         THE KNOWLEDGE SERIES
       </p>
-      <h1 className="m-0 text-center text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.2] font-normal text-auth-ink">
+      <h1 className="m-0 text-center text-[clamp(1.8rem,3vw,2.6rem)] leading-[1.2] font-normal text-brand-ink">
         {title}
       </h1>
-      <p className="mt-[0.65rem] mb-8 text-center text-[0.9rem] text-auth-muted italic">
+      <p
+        lang="en"
+        className="mt-[0.65rem] mb-8 text-center font-tagline text-[0.9rem] text-brand-muted italic"
+      >
         {description}
       </p>
 
@@ -46,16 +52,16 @@ export default function AuthForm({
       >
         {children}
         {status && (
-          <p className="mt-3 text-center text-xs text-auth-muted" role="status">
+          <p className="mt-3 text-center text-xs text-brand-muted" role="status">
             {status}
           </p>
         )}
       </form>
 
-      <p className="mt-4 text-center text-xs text-auth-muted">
+      <p className="mt-4 text-center text-xs text-brand-muted">
         {footer.prompt && `${footer.prompt} `}
         <Link
-          className="text-inherit underline-offset-2 hover:underline"
+          className="brand-link"
           href={footer.href}
         >
           {footer.label}

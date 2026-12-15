@@ -1,25 +1,41 @@
 @import "tailwindcss";
-@import "../components/ui/auth-controls.css";
 
-/* 專案共用的品牌色與字型。 */
+/* 先載入共用控制項，再套用首頁和指南的選單尺寸。 */
+@import "../components/ui/auth-controls.css";
+@import "../components/ui/landing.css";
+
 @theme {
-  --font-auth: "Noto Serif TC", serif;
-  --color-auth-paper: #f5f4ed;
-  --color-auth-ink: #183b35;
-  --color-auth-green: #315c50;
-  --color-auth-green-hover: #245247;
-  --color-auth-muted: #827c6b;
-  --color-auth-label: #514d42;
-  --color-auth-border: #d8d2c4;
-  --color-auth-input: #fbfaf6;
-  --color-auth-placeholder: #aaa494;
-  --color-auth-disabled-bg: #eeece5;
-  --color-auth-error: #a34f3d;
+  /* 全站預設用 Noto Serif TC，系列名稱和斜體副標各用一套英文字型。 */
+  --font-brand: "Noto Serif TC", serif;
+  --font-series: "Cormorant Garamond", var(--font-brand);
+  --font-tagline: "EB Garamond", var(--font-brand);
+
+  /* 首頁和認證頁共用這組顏色，換品牌色時只要改這裡。 */
+  --color-brand-paper: #f5f4ed;
+  --color-brand-ink: #183b35;
+  --color-brand-green: #315c50;
+  --color-brand-green-hover: #245247;
+  --color-brand-muted: #827c6b;
+  --color-brand-label: #514d42;
+  --color-brand-gold: #876a40;
+  --color-brand-gold-light: #d6bd8c;
+  --color-brand-wood: #6b5038;
+  --color-brand-border: #d8d2c4;
+  --color-brand-input: #fbfaf6;
+  --color-brand-placeholder: #aaa494;
+  --color-brand-disabled-bg: #eeece5;
+  --color-brand-error: #a34f3d;
+
+  /* 小於這個寬度時，兩種版面都用 max-tablet 切換成單欄。 */
+  --breakpoint-tablet: 760px;
+
+  /* 按鈕和輸入框的過渡時間一致，焦點外框也會跟著品牌綠一起換色。 */
+  --transition-duration-control: 140ms;
+  --shadow-field-focus: 0 0 0 2px color-mix(in srgb, var(--color-brand-green) 16%, transparent);
 }
 
-/* 預設繼承中文字型，英文標題可以另外用 Tailwind 選字型。 */
 html {
-  font-family: var(--font-auth);
+  font-family: var(--font-brand);
 }
 
 html,
@@ -31,4 +47,11 @@ body {
 
 body {
   min-height: 100svh;
+}
+
+@layer components {
+  /* 文字連結預設跟著周圍的文字顏色，各頁可再調整顏色和底線距離。 */
+  .brand-link {
+    @apply text-inherit underline-offset-2 hover:underline;
+  }
 }

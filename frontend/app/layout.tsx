@@ -16,7 +16,7 @@ export default function RootLayout({
         />
         {/* eslint-disable-next-line @next/next/no-page-custom-font -- 字型由 App Router 根版面全站載入。 */}
         <link
-          href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;600;700&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&family=EB+Garamond:ital,wght@1,400&family=Noto+Serif+TC:wght@400;500;600;700&display=swap"
           rel="stylesheet"
         />
       </head>
