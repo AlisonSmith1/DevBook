@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { useForm } from "@tanstack/react-form";
 import { z } from "zod";
 import AuthButton from "@/components/ui/button";
@@ -83,12 +84,12 @@ export default function LoginInput() {
           />
           保持登入
         </label>
-        <a
+        <Link
           className="text-inherit underline-offset-2 hover:underline"
-          href="/forgot-password"
+          href="/reset"
         >
           忘記密碼？
-        </a>
+        </Link>
       </div>
 
       <form.Subscribe selector={(state) => state.isSubmitting}>

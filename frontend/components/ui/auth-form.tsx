@@ -6,12 +6,12 @@ interface AuthFormProps {
   description: string;
   children: ReactNode;
   status: string;
-  footer: { prompt: string; href: string; label: string };
+  footer: { prompt?: string; href: string; label: ReactNode };
   onSubmit: () => void | Promise<void>;
   onChange?: () => void;
 }
 
-/** 登入和註冊共用同一套排版，欄位跟驗證規則留給各頁處理。 */
+/** 登入、註冊和找回密碼共用同一套排版，欄位跟驗證規則留給各頁處理。 */
 export default function AuthForm({
   title,
   description,
@@ -53,7 +53,7 @@ export default function AuthForm({
       </form>
 
       <p className="mt-4 text-center text-xs text-auth-muted">
-        {footer.prompt}{" "}
+        {footer.prompt && `${footer.prompt} `}
         <Link
           className="text-inherit underline-offset-2 hover:underline"
           href={footer.href}

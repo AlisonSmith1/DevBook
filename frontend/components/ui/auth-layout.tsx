@@ -10,6 +10,7 @@ export interface AuthLayoutProps {
 const backgroundImageByPath: Record<string, string> = {
   "/login": "/images/auth-background.png",
   "/register": "/images/auth-background02.png",
+  "/reset": "/images/auth-background.png",
 };
 
 /** 登入相關頁面共用的左右分割版面。 */
