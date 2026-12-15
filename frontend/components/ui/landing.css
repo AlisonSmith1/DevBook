@@ -1,0 +1,48 @@
+@layer components {
+  /* 書封保留原本的長寬比，螢幕比較矮時就跟著高度縮小。 */
+  .landing-book {
+    @apply h-auto w-[min(73%,58svh)] max-tablet:w-[min(50vw,26svh)];
+    filter: drop-shadow(0.7vw 1vw 1vw rgb(22 32 24 / 24%));
+  }
+
+  /* 選單的字級和間距一起縮放，兩頁就能沿用相同的比例。 */
+  .landing-menu {
+    @apply flex w-full min-w-0 flex-col items-center px-4 text-center;
+    font-size: clamp(0.84rem, min(1.48vw, 2.4svh), 1.5rem);
+  }
+
+  .landing-title {
+    @apply mt-[0.36em] text-[2.5em] leading-[1.2] font-medium text-balance;
+  }
+
+  .landing-title::after {
+    @apply mx-auto block h-px w-[1.75em] bg-brand-gold-light content-[''];
+  }
+
+  .landing-actions {
+    @apply mt-[2.35em] flex w-[14.4em] max-w-full flex-col gap-[1.6em];
+  }
+
+  /* 顏色、滑過和鍵盤焦點沿用共用按鈕，這裡只調整選單尺寸。 */
+  .landing-action {
+    @apply min-h-[2.2em] w-full py-1 text-[1em];
+  }
+
+  @variant max-tablet {
+    .landing-menu {
+      @apply text-base;
+    }
+
+    .landing-title {
+      @apply text-[clamp(1.5rem,8.5vw,2.5rem)];
+    }
+
+    .landing-actions {
+      @apply mt-7 gap-4;
+    }
+
+    .landing-action {
+      @apply min-h-11;
+    }
+  }
+}
