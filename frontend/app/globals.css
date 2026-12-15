@@ -1,0 +1,34 @@
+@import "tailwindcss";
+@import "../components/ui/auth-controls.css";
+
+/* 專案共用的品牌色與字型。 */
+@theme {
+  --font-auth: "Noto Serif TC", serif;
+  --color-auth-paper: #f5f4ed;
+  --color-auth-ink: #183b35;
+  --color-auth-green: #315c50;
+  --color-auth-green-hover: #245247;
+  --color-auth-muted: #827c6b;
+  --color-auth-label: #514d42;
+  --color-auth-border: #d8d2c4;
+  --color-auth-input: #fbfaf6;
+  --color-auth-placeholder: #aaa494;
+  --color-auth-disabled-bg: #eeece5;
+  --color-auth-error: #a34f3d;
+}
+
+/* 預設繼承中文字型，英文標題可以另外用 Tailwind 選字型。 */
+html {
+  font-family: var(--font-auth);
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+}
+
+body {
+  min-height: 100svh;
+}
